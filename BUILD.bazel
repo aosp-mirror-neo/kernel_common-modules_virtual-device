@@ -636,6 +636,7 @@ pkg_files(
         "//common:kernel_aarch64_16k",
         "//common:kernel_aarch64_16k_images",
         "//common:test_mappings_zip",
+        "//common:tests_zip_arm64_16k",
     ],
     strip_prefix = strip_prefix.files_only(),
     visibility = ["//visibility:private"],
