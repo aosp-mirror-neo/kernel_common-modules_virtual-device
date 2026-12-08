@@ -634,7 +634,7 @@ pkg_files(
         ":virtual_device_aarch64_16k_initramfs",
         ":virtual_device_aarch64_16k_modules_install",
         "//common:kernel_aarch64_16k",
-        "//common:kernel_aarch64_16k_images",
+        "//common:kernel_aarch64_16k_system_dlkm_image",
         "//common:test_mappings_zip",
     ],
     strip_prefix = strip_prefix.files_only(),
